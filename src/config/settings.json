@@ -1,0 +1,93 @@
+{
+  "appName": "JUKWAA LIVE",
+  "version": "1.0.0",
+  "projectName": "Sanctuary Live - Sunday Service",
+  "theme": "obsidian-dark",
+  "streaming": {
+    "encoder": {
+      "resolution": "1080p60",
+      "bitrateKbps": 4500,
+      "fps": 60,
+      "keyframeIntervalSec": 2
+    },
+    "destinations": [
+      {
+        "id": "youtube",
+        "name": "YouTube Live",
+        "enabled": true,
+        "rtmpUrl": "rtmp://a.rtmp.youtube.com/live2",
+        "streamKey": ""
+      },
+      {
+        "id": "facebook",
+        "name": "Facebook Live",
+        "enabled": false,
+        "rtmpUrl": "rtmps://live-api-s.facebook.com:443/rtmp/",
+        "streamKey": ""
+      },
+      {
+        "id": "tiktok",
+        "name": "TikTok Live",
+        "enabled": false,
+        "rtmpUrl": "rtmp://push.tiktok.com/live/",
+        "streamKey": ""
+      },
+      {
+        "id": "custom",
+        "name": "Custom Church RTMP",
+        "enabled": false,
+        "rtmpUrl": "",
+        "streamKey": ""
+      }
+    ]
+  },
+  "cameraDefaults": {
+    "resolution": "1080p",
+    "fps": 60,
+    "aspectRatio": "16:9",
+    "zoom": 1.0,
+    "mirror": false,
+    "flip": false,
+    "brightness": 100,
+    "contrast": 100
+  },
+  "ndi": {
+    "outputStreamName": "JUKWAA-LIVE (Program Output)",
+    "includeAlpha": false,
+    "bibleShow": {
+      "defaultNdiUrl": "ndi://BIBLESHOW-PC/Bible Show Output",
+      "autoConnect": true,
+      "displayMode": "fullscreen"
+    },
+    "discoveredPresets": [
+      {
+        "name": "BIBLESHOW-PC (Bible Show Output)",
+        "url": "ndi://BIBLESHOW-PC/Bible Show Output",
+        "isBibleShow": true
+      },
+      {
+        "name": "CHURCH-HALL (NDI Hall Feed)",
+        "url": "ndi://CHURCH-HALL/Hall Feed",
+        "isBibleShow": false
+      },
+      {
+        "name": "CAM-01-PTZ (Sanctuary PTZ)",
+        "url": "ndi://CAM-01-PTZ/PTZ-Main",
+        "isBibleShow": false
+      }
+    ]
+  },
+  "projector": {
+    "targetMonitorId": "monitor-2",
+    "targetMonitorName": "Display 2 (HDMI Projector / Hall Screen)",
+    "autoMirrorProgram": true,
+    "background": "solid-black",
+    "fullscreenOnLaunch": true
+  },
+  "audio": {
+    "masterGain": 100,
+    "defaultMicDevice": "",
+    "defaultLineInDevice": "",
+    "muteOnStartup": false
+  }
+}
